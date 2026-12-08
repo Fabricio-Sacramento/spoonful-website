@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Argos × Spoonful — Proposta de Branding</title>
+<meta name="description" content="Proposta de Branding para a Argos Tecnologia e Soluções. Spoonful Design, dezembro de 2026.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=DM+Serif+Display:ital@0;1&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#0A1020;
+  --ink-2:#111A2E;
+  --paper:#F4F1EA;
+  --paper-2:#EAE6DC;
+  --accent:#FF6A1F;
+  --accent-deep:#C9470A;
+  --text-d:#E9ECF3;
+  --mute-d:#8E98AE;
+  --text-l:#141A28;
+  --mute-l:#5C6373;
+  --wire-d:rgba(255,255,255,.13);
+  --wire-l:rgba(10,16,32,.16);
+  --serif:"DM Serif Display",Georgia,serif;
+  --sans:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"Space Mono",ui-monospace,Menlo,monospace;
+  --pad:clamp(22px,5vw,72px);
+  --max:1180px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);font-size:17px;line-height:1.6;color:var(--text-d);background:var(--ink);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+::selection{background:var(--accent);color:var(--ink)}
+
+/* barra fixa */
+.bar{position:fixed;inset:0 0 auto 0;z-index:20;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:14px var(--pad);font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--text-d);background:rgba(10,16,32,.82);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--wire-d)}
+.bar b{color:var(--accent);font-weight:700}
+.bar span:last-child{color:var(--mute-d)}
+.progress{position:fixed;top:0;left:0;height:2px;width:0;background:var(--accent);z-index:21}
+
+/* seções */
+.slide{padding:clamp(84px,12vh,140px) var(--pad)}
+.slide.light{background:var(--paper);color:var(--text-l)}
+.slide.dark-2{background:var(--ink-2)}
+.col{max-width:var(--max);margin:0 auto}
+.label{display:flex;align-items:center;gap:14px;font-family:var(--mono);font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--mute-d);margin-bottom:28px}
+.label::after{content:"";flex:1;height:1px;background:var(--wire-d)}
+.label i{font-style:normal;color:var(--accent)}
+.light .label{color:var(--mute-l)}
+.light .label::after{background:var(--wire-l)}
+.light .label i{color:var(--accent-deep)}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.06;letter-spacing:-.01em;text-wrap:balance}
+h1{font-size:clamp(44px,8.2vw,112px)}
+h2{font-size:clamp(34px,5vw,64px);max-width:18ch;margin-bottom:28px}
+h3{font-size:26px;line-height:1.15}
+em{font-style:italic;color:var(--accent)}
+.light em{color:var(--accent-deep)}
+.lead{font-size:clamp(18px,1.6vw,21px);max-width:62ch;color:var(--text-d)}
+.light .lead{color:var(--text-l)}
+p + p{margin-top:14px}
+.mute{color:var(--mute-d)}
+.light .mute{color:var(--mute-l)}
+.small{font-size:14px}
+
+/* capa */
+.cover{min-height:100vh;display:flex;flex-direction:column;justify-content:flex-end;position:relative;overflow:hidden;padding-top:120px}
+.rings{position:absolute;right:-12vw;top:50%;width:min(86vw,880px);aspect-ratio:1;transform:translateY(-52%);pointer-events:none}
+.rings circle{fill:none;stroke:rgba(255,255,255,.11);stroke-width:1}
+.rings .hot{stroke:var(--accent);stroke-width:1.5;stroke-dasharray:3 9}
+.rings .dot{fill:var(--accent);stroke:none}
+.cover .col{position:relative;width:100%}
+.cover-kicker{font-family:var(--mono);font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--accent);margin-bottom:26px}
+.cover p.lead{margin-top:30px;max-width:50ch}
+.cover-meta{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:clamp(48px,9vh,96px);border-top:1px solid var(--wire-d)}
+.cover-meta div{padding:18px 18px 0 0;font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--mute-d)}
+.cover-meta strong{display:block;margin-top:6px;font-family:var(--sans);font-size:16px;letter-spacing:0;text-transform:none;font-weight:500;color:var(--text-d)}
+.index{display:grid;grid-template-columns:repeat(4,1fr);gap:8px 24px;margin-top:44px;list-style:none;font-family:var(--mono);font-size:12px}
+.index a{display:flex;gap:10px;padding:8px 0;text-decoration:none;color:var(--mute-d);border-bottom:1px solid transparent}
+.index a:hover{color:var(--text-d);border-color:var(--accent)}
+.index span{color:var(--accent)}
+
+/* grids */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,72px);align-items:start}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);margin-top:56px;border-top:1px solid var(--wire-l)}
+.fact{padding:22px 20px 4px 0}
+.fact b{display:block;font-family:var(--serif);font-weight:400;font-size:clamp(34px,4vw,52px);line-height:1}
+.fact span{display:block;margin-top:10px;font-size:14px;color:var(--mute-l);max-width:22ch}
+.source{margin-top:20px;font-family:var(--mono);font-size:11px;color:var(--mute-l)}
+
+.goals{display:grid;grid-template-columns:repeat(2,1fr);gap:0;margin-top:48px;counter-reset:g}
+.goal{padding:28px 28px 28px 0;border-top:1px solid var(--wire-d);counter-increment:g}
+.goal::before{content:"0" counter(g);font-family:var(--mono);font-size:12px;color:var(--accent);display:block;margin-bottom:14px}
+.goal h3{margin-bottom:10px}
+.goal p{color:var(--mute-d);max-width:44ch}
+
+/* escopo */
+.scope{margin-top:52px;border-top:1px solid var(--wire-l)}
+.scope-row{display:grid;grid-template-columns:72px 1fr 1.5fr;gap:24px;padding:34px 0;border-bottom:1px solid var(--wire-l)}
+.scope-n{font-family:var(--mono);font-size:13px;color:var(--accent-deep);padding-top:8px}
+.scope-row h3{margin-bottom:10px}
+.scope-row .desc{font-size:15px;color:var(--mute-l);max-width:34ch}
+.scope-row ul{list-style:none}
+.scope-row li{position:relative;padding:9px 0 9px 22px;border-bottom:1px dashed var(--wire-l);font-size:16px}
+.scope-row li:last-child{border-bottom:0}
+.scope-row li::before{content:"";position:absolute;left:0;top:19px;width:8px;height:1px;background:var(--accent-deep)}
+.scope-row li small{display:block;font-size:13.5px;color:var(--mute-l);margin-top:2px}
+.tag{display:inline-block;margin-top:14px;font-family:var(--mono);font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;padding:5px 9px;border:1px solid var(--wire-l);border-radius:99px;color:var(--mute-l)}
+
+/* método */
+.dd-grid{display:grid;grid-template-columns:repeat(4,1fr);margin-top:52px}
+.dd{padding:26px 24px 26px 0;border-top:1px solid var(--wire-d)}
+.dd .shape{width:56px;height:56px;margin-bottom:22px}
+.dd .shape path{fill:none;stroke:var(--accent);stroke-width:1.5}
+.dd .k{font-family:var(--mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--mute-d);margin-bottom:8px}
+.dd h3{margin-bottom:10px}
+.dd p{font-size:15px;color:var(--mute-d)}
+.dd .out{margin-top:14px;font-size:14px;color:var(--text-d)}
+.dd .out b{font-family:var(--mono);font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);font-weight:400;display:block;margin-bottom:2px}
+
+/* cronograma */
+.tl{margin-top:52px}
+.tl-head,.tl-row{display:grid;grid-template-columns:minmax(200px,1.1fr) 3fr;gap:24px;align-items:center}
+.tl-weeks{display:grid;grid-template-columns:repeat(6,1fr);font-family:var(--mono);font-size:11px;letter-spacing:.1em;color:var(--mute-l)}
+.tl-weeks span{padding:0 0 10px 8px;border-left:1px solid var(--wire-l)}
+.tl-row{padding:16px 0;border-top:1px solid var(--wire-l)}
+.tl-row h4{font-family:var(--sans);font-size:16px;font-weight:700}
+.tl-row h4 small{display:block;font-weight:400;font-size:13.5px;color:var(--mute-l)}
+.tl-track{position:relative;height:30px;background:repeating-linear-gradient(90deg,var(--wire-l) 0 1px,transparent 1px calc(100%/6))}
+.tl-bar{position:absolute;top:5px;bottom:5px;left:calc((var(--s) - 1) * 100% / 6);width:calc((var(--e) - var(--s) + 1) * 100% / 6);background:var(--ink);border-radius:3px;display:flex;align-items:center;padding:0 10px;font-family:var(--mono);font-size:10.5px;letter-spacing:.08em;color:var(--paper);white-space:nowrap;overflow:hidden}
+.tl-bar.hot{background:var(--accent-deep)}
+.marks{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:40px;border-top:1px solid var(--wire-l)}
+.mark{padding:20px 20px 0 0}
+.mark b{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-deep);font-weight:700;display:block;margin-bottom:6px}
+.mark span{font-size:15px;color:var(--mute-l)}
+
+/* investimento */
+.inv{display:grid;grid-template-columns:1.15fr 1fr;gap:clamp(28px,5vw,72px);margin-top:44px;align-items:start}
+.price-box{border:1px solid var(--wire-d);padding:clamp(26px,3.4vw,44px);background:rgba(255,255,255,.025)}
+.price-ref{font-family:var(--mono);font-size:13px;color:var(--mute-d)}
+.price-ref s{color:var(--mute-d)}
+.price{font-family:var(--serif);font-size:clamp(60px,8.4vw,112px);line-height:1;margin:14px 0 10px;letter-spacing:-.02em}
+.price sup{font-family:var(--mono);font-size:.2em;letter-spacing:.1em;vertical-align:top;position:relative;top:.9em;margin-right:10px;color:var(--accent)}
+.price-note{font-size:14.5px;color:var(--mute-d)}
+.pay{display:grid;grid-template-columns:1fr 1fr;margin-top:30px;border-top:1px solid var(--wire-d)}
+.pay div{padding:18px 16px 0 0}
+.pay b{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);font-weight:400;display:block}
+.pay strong{display:block;font-family:var(--serif);font-weight:400;font-size:30px;margin:4px 0 2px}
+.pay span{font-size:14px;color:var(--mute-d)}
+.incl h3{margin-bottom:14px}
+.incl ul{list-style:none;margin-bottom:34px}
+.incl li{padding:9px 0 9px 24px;position:relative;border-bottom:1px solid var(--wire-d);font-size:15.5px}
+.incl li::before{position:absolute;left:0;font-family:var(--mono);font-size:13px}
+.incl .yes li::before{content:"+";color:var(--accent)}
+.incl .no li{color:var(--mute-d)}
+.incl .no li::before{content:"–";color:var(--mute-d)}
+
+/* termos */
+.terms{display:grid;grid-template-columns:repeat(3,1fr);margin-top:48px}
+.term{padding:24px 26px 24px 0;border-top:1px solid var(--wire-l)}
+.term b{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-deep);display:block;margin-bottom:8px}
+.term p{font-size:15px;color:var(--mute-l)}
+
+/* fechamento */
+.close{min-height:88vh;display:flex;flex-direction:column;justify-content:center;position:relative;overflow:hidden}
+.close h2{font-size:clamp(44px,7.4vw,104px);max-width:14ch}
+.cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:40px}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:16px 24px;font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;border:1px solid var(--wire-d);color:var(--text-d);transition:background .2s,color .2s,border-color .2s}
+.btn:hover{border-color:var(--accent);color:var(--accent)}
+.btn.solid{background:var(--accent);border-color:var(--accent);color:var(--ink);font-weight:700}
+.btn.solid:hover{background:var(--paper);border-color:var(--paper);color:var(--ink)}
+.btn:focus-visible,.index a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;margin-top:clamp(56px,10vh,110px);padding-top:18px;border-top:1px solid var(--wire-d);font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--mute-d)}
+
+/* entrada suave */
+.js .rv{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
+.js .rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .js .rv{opacity:1;transform:none;transition:none}
+}
+
+/* responsivo */
+@media (max-width:980px){
+  .two,.inv{grid-template-columns:1fr}
+  .facts,.dd-grid{grid-template-columns:repeat(2,1fr)}
+  .terms{grid-template-columns:repeat(2,1fr)}
+  .scope-row{grid-template-columns:48px 1fr}
+  .scope-row ul{grid-column:2}
+  .scope-row .desc{max-width:none}
+  .index,.cover-meta{grid-template-columns:repeat(2,1fr)}
+  .rings{opacity:.55}
+}
+@media (max-width:640px){
+  body{font-size:16px}
+  .bar span:last-child{display:none}
+  .goals,.terms,.marks,.dd-grid{grid-template-columns:1fr}
+  .facts{grid-template-columns:repeat(2,1fr)}
+  .scope-row{grid-template-columns:1fr;gap:10px}
+  .scope-row ul{grid-column:1}
+  .scope-n{padding-top:0}
+  .tl-head{display:none}
+  .tl-row{grid-template-columns:1fr;gap:10px}
+  .tl-bar{font-size:10px}
+  .index{grid-template-columns:1fr 1fr}
+  .pay{grid-template-columns:1fr}
+  .btn{width:100%;justify-content:center}
+}
+@media print{
+  .bar,.progress{display:none}
+  .slide{break-inside:avoid;padding:40px}
+  .cover,.close{min-height:auto}
+}
+</style>
+</head>
+<body>
+<div class="progress" id="progress"></div>
+<header class="bar">
+  <span><b>Argos</b> × Spoonful</span>
+  <span>Proposta de Branding · 12.2026</span>
+</header>
+
+<main>
+
+<!-- 00 CAPA -->
+<section class="slide cover" id="capa">
+  <svg class="rings" viewBox="0 0 800 800" aria-hidden="true">
+    <circle cx="400" cy="400" r="398"/>
+    <circle cx="400" cy="400" r="318"/>
+    <circle class="hot" cx="400" cy="400" r="238"/>
+    <circle cx="400" cy="400" r="158"/>
+    <circle cx="400" cy="400" r="78"/>
+    <circle class="dot" cx="400" cy="400" r="7"/>
+    <circle class="dot" cx="568" cy="232" r="4"/>
+  </svg>
+  <div class="col">
+    <p class="cover-kicker">Proposta de Branding</p>
+    <h1>Uma marca à altura do que a Argos <em>já entrega.</em></h1>
+    <p class="lead">Identidade visual, papelaria, assets, manual, apresentação e o projeto do novo website em Figma, com Design System. Um sistema único, pensado para funcionar do edital à tela do produto.</p>
+
+    <div class="cover-meta">
+      <div>Cliente<strong>Argos Tecnologia e Soluções</strong></div>
+      <div>Estúdio<strong>Spoonful Design</strong></div>
+      <div>Data<strong>08 de dezembro de 2026</strong></div>
+      <div>Validade<strong>até 23 de dezembro de 2026</strong></div>
+    </div>
+
+    <ol class="index">
+      <li><a href="#contexto"><span>01</span>Contexto</a></li>
+      <li><a href="#objetivos"><span>02</span>Objetivos</a></li>
+      <li><a href="#escopo"><span>03</span>Escopo</a></li>
+      <li><a href="#metodo"><span>04</span>Metodologia</a></li>
+      <li><a href="#cronograma"><span>05</span>Cronograma</a></li>
+      <li><a href="#investimento"><span>06</span>Investimento</a></li>
+      <li><a href="#termos"><span>07</span>Termos</a></li>
+      <li><a href="#proximo"><span>08</span>Próximos passos</a></li>
+    </ol>
+  </div>
+</section>
+
+<!-- 01 CONTEXTO -->
+<section class="slide light" id="contexto">
+  <div class="col">
+    <p class="label rv"><i>01</i> Contexto</p>
+    <div class="two">
+      <h2 class="rv">A operação amadureceu rápido. A marca precisa <em>acompanhar.</em></h2>
+      <div class="rv">
+        <p class="lead">Em pouco tempo a Argos colocou plataformas próprias em produção, fechou contratos com órgãos públicos e abriu três frentes de atuação: tecnologia, licitações e gestão de pessoas.</p>
+        <p class="mute">Esse conteúdo existe e é forte. O que falta é sistema: uma assinatura que se sustente num edital impresso em preto e branco, numa proposta comercial, no ícone de um app e na tela de login de um produto. Hoje cada um desses pontos de contato é resolvido caso a caso.</p>
+        <p class="mute">Para quem vende para o setor público, consistência visual pesa. Ela é lida como organização, e organização é lida como capacidade de entrega.</p>
+      </div>
+    </div>
+    <div class="facts rv">
+      <div class="fact"><b>9</b><span>plataformas e sistemas próprios em produção</span></div>
+      <div class="fact"><b>5</b><span>estados com órgãos e instituições atendidos</span></div>
+      <div class="fact"><b>3</b><span>frentes: tecnologia, licitações e gestão de pessoas</span></div>
+      <div class="fact"><b>1</b><span>marca para dar unidade a tudo isso</span></div>
+    </div>
+    <p class="source">Fonte dos números: Portfólio Comercial Argos 2026.</p>
+  </div>
+</section>
+
+<!-- 02 OBJETIVOS -->
+<section class="slide" id="objetivos">
+  <div class="col">
+    <p class="label rv"><i>02</i> Objetivos</p>
+    <h2 class="rv">O que este projeto precisa <em>resolver.</em></h2>
+    <div class="goals">
+      <div class="goal rv">
+        <h3>Autoridade técnica</h3>
+        <p>Uma identidade que comunique tecnologia, rigor e confiabilidade para gestores públicos e decisores de empresas, sem cair no visual genérico de "empresa de TI".</p>
+      </div>
+      <div class="goal rv">
+        <h3>Um sistema, não só um logo</h3>
+        <p>Assinaturas, cores, tipografia e grafismos com regras claras, para que qualquer pessoa da equipe aplique a marca do jeito certo.</p>
+      </div>
+      <div class="goal rv">
+        <h3>Unidade entre as frentes</h3>
+        <p>Uma regra de assinatura que organize a relação entre a Argos e seus produtos (Portal Argos, Licita Argos e os demais), hoje apresentados de formas diferentes.</p>
+      </div>
+      <div class="goal rv">
+        <h3>Presença digital profissional</h3>
+        <p>O projeto de interface do novo website, construído sobre um Design System próprio e pronto para a equipe de desenvolvimento da Argos implementar.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 03 ESCOPO -->
+<section class="slide light" id="escopo">
+  <div class="col">
+    <p class="label rv"><i>03</i> Escopo de entregas</p>
+    <div class="two">
+      <h2 class="rv">Seis frentes, <em>um só sistema.</em></h2>
+      <p class="lead rv">Cada entrega nasce da anterior. A identidade define as regras, a papelaria e os assets colocam essas regras em uso, o manual documenta, a apresentação defende e o website aplica tudo em escala.</p>
+    </div>
+
+    <div class="scope">
+      <div class="scope-row rv">
+        <div class="scope-n">3.1</div>
+        <div>
+          <h3>Identidade Visual</h3>
+          <p class="desc">O núcleo da marca: logotipo e os elementos que o sustentam.</p>
+        </div>
+        <ul>
+          <li>Assinatura horizontal</li>
+          <li>Assinatura vertical</li>
+          <li>Versão monocromática <small>Para documentos oficiais, carimbos, gravações e impressão a uma cor.</small></li>
+          <li>Versões positiva e negativa <small>Aplicação sobre fundos claros e escuros.</small></li>
+          <li>Símbolo isolado e versão reduzida <small>Para favicon, avatar e ícones de app.</small></li>
+          <li>Paleta cromática e sistema tipográfico <small>Com fontes de licença aberta, sem custo adicional para a Argos.</small></li>
+        </ul>
+      </div>
+
+      <div class="scope-row rv">
+        <div class="scope-n">3.2</div>
+        <div>
+          <h3>Papelaria</h3>
+          <p class="desc">A marca nos pontos de contato do dia a dia comercial e institucional.</p>
+        </div>
+        <ul>
+          <li>Cartão de visita <small>Frente e verso, arquivo fechado para gráfica, mais versão digital.</small></li>
+          <li>Assinatura de e-mail <small>Modelo em HTML, compatível com Gmail e Outlook.</small></li>
+          <li>Papel timbrado A4 <small>Em PDF e como modelo editável em Word / Google Docs.</small></li>
+          <li>Modelo de proposta e ofício <small>Capa e página interna para propostas comerciais, ofícios e documentos de licitação.</small></li>
+        </ul>
+      </div>
+
+      <div class="scope-row rv">
+        <div class="scope-n">3.3</div>
+        <div>
+          <h3>Assets de Branding</h3>
+          <p class="desc">A linguagem visual que faz a marca ser reconhecida mesmo sem o logo.</p>
+        </div>
+        <ul>
+          <li>Padrões gráficos (patterns) <small>Dois padrões derivados do símbolo, em versão clara e escura.</small></li>
+          <li>Grafismos e elementos de apoio <small>Linhas, molduras e recortes para compor layouts.</small></li>
+          <li>Família de ícones <small>12 ícones no mesmo traço, cobrindo as três frentes e os principais serviços.</small></li>
+          <li>Kit de redes sociais <small>Avatar, capa de LinkedIn e 3 modelos editáveis de post e story.</small></li>
+          <li>Regra de assinatura para produtos <small>Como "Argos" se combina com o nome de cada plataforma (lockup), com 2 exemplos aplicados.</small></li>
+        </ul>
+      </div>
+
+      <div class="scope-row rv">
+        <div class="scope-n">3.4</div>
+        <div>
+          <h3>Manual de Uso da Marca</h3>
+          <p class="desc">O documento de consulta para a equipe e para fornecedores.</p>
+        </div>
+        <ul>
+          <li>Conceito e construção da marca</li>
+          <li>Assinaturas, área de proteção e redução mínima</li>
+          <li>Cores <small>Especificações em HEX, RGB, CMYK e referência Pantone.</small></li>
+          <li>Tipografia e hierarquia</li>
+          <li>Usos corretos e incorretos</li>
+          <li>Aplicações de papelaria, assets e ambiente digital</li>
+        </ul>
+      </div>
+
+      <div class="scope-row rv">
+        <div class="scope-n">3.5</div>
+        <div>
+          <h3>Apresentação da Marca</h3>
+          <p class="desc">A defesa do projeto, para apresentar a nova identidade a sócios, equipe e clientes.</p>
+        </div>
+        <ul>
+          <li>Deck de apresentação da nova marca <small>Conceito, racional criativo, sistema visual e aplicações em mockups.</small></li>
+          <li>Modelo de apresentação institucional <small>Slides-mestre editáveis (capa, seção, conteúdo, dados e encerramento) para uso comercial.</small></li>
+        </ul>
+      </div>
+
+      <div class="scope-row rv">
+        <div class="scope-n">3.6</div>
+        <div>
+          <h3>Website e Design System</h3>
+          <p class="desc">O projeto de interface da versão profissional do portal atual, construído sobre um Design System que a Argos passa a ter como patrimônio.</p>
+          <span class="tag">Somente Figma</span>
+        </div>
+        <ul>
+          <li>Arquitetura e hierarquia de conteúdo <small>Reorganização do portal de entrada e do portfólio comercial.</small></li>
+          <li>Até 5 páginas, em desktop e mobile <small>Montadas com os componentes do Design System: Home, Soluções e Plataformas, Licitações e Curso, Orçamento e Contato, Trabalhe Conosco.</small></li>
+          <li>Design System do website <small>Biblioteca em Figma que traduz a identidade visual para o ambiente digital e serve de base para todas as páginas.</small></li>
+          <li>Fundamentos como variáveis (design tokens) <small>Cores, tipografia, espaçamentos, grid, raios e sombras, nomeados para mapear direto no código.</small></li>
+          <li>Componentes com variantes e estados <small>Botões, campos de formulário, cards, navegação, cabeçalho, rodapé e seções-padrão, em Auto Layout e responsivos.</small></li>
+          <li>Documentação de uso <small>Página de referência no próprio arquivo, com regras de aplicação de cada componente.</small></li>
+          <li>Protótipo navegável</li>
+          <li>Arquivo organizado para handoff <small>Pronto para a equipe de desenvolvimento da Argos implementar.</small></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 04 METODOLOGIA -->
+<section class="slide dark-2" id="metodo">
+  <div class="col">
+    <p class="label rv"><i>04</i> Metodologia</p>
+    <div class="two">
+      <h2 class="rv">Double Diamond: abrir para entender, <em>fechar para decidir.</em></h2>
+      <p class="lead rv">Trabalhamos em quatro etapas, com dois momentos de aprovação formal. Nada avança para produção sem a Argos validar a direção. Isso protege o prazo e evita retrabalho.</p>
+    </div>
+    <div class="dd-grid">
+      <div class="dd rv">
+        <svg class="shape" viewBox="0 0 56 56" aria-hidden="true"><path d="M4 28 L52 6 V50 Z"/></svg>
+        <p class="k">Etapa 1</p>
+        <h3>Descobrir</h3>
+        <p>Reunião de imersão, questionário de marca, leitura do portfólio e análise de concorrentes e referências do setor.</p>
+        <p class="out"><b>Saída</b>Panorama de marca e mercado</p>
+      </div>
+      <div class="dd rv">
+        <svg class="shape" viewBox="0 0 56 56" aria-hidden="true"><path d="M52 28 L4 6 V50 Z"/></svg>
+        <p class="k">Etapa 2</p>
+        <h3>Definir</h3>
+        <p>Atributos de marca, tom e direção criativa, consolidados em um brief curto e em moodboards.</p>
+        <p class="out"><b>Saída</b>Brief criativo validado</p>
+      </div>
+      <div class="dd rv">
+        <svg class="shape" viewBox="0 0 56 56" aria-hidden="true"><path d="M4 28 L52 6 V50 Z"/></svg>
+        <p class="k">Etapa 3</p>
+        <h3>Desenvolver</h3>
+        <p>Estudo de caminhos para o logotipo, construção do sistema visual e apresentação do conceito escolhido.</p>
+        <p class="out"><b>Saída</b>Conceito de marca aprovado</p>
+      </div>
+      <div class="dd rv">
+        <svg class="shape" viewBox="0 0 56 56" aria-hidden="true"><path d="M52 28 L4 6 V50 Z"/></svg>
+        <p class="k">Etapa 4</p>
+        <h3>Entregar</h3>
+        <p>Refinamento, produção de papelaria, assets, manual, apresentação, Design System e projeto do website. Exportação e organização dos arquivos.</p>
+        <p class="out"><b>Saída</b>Pacote final da marca</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 05 CRONOGRAMA -->
+<section class="slide light" id="cronograma">
+  <div class="col">
+    <p class="label rv"><i>05</i> Cronograma</p>
+    <div class="two">
+      <h2 class="rv">Seis semanas, da imersão <em>à entrega.</em></h2>
+      <p class="lead rv">O prazo conta a partir do início do projeto (aceite, primeira parcela e questionário respondido) e considera retorno da Argos em até 3 dias úteis a cada rodada de aprovação.</p>
+    </div>
+
+    <div class="tl rv">
+      <div class="tl-head">
+        <span></span>
+        <div class="tl-weeks"><span>S1</span><span>S2</span><span>S3</span><span>S4</span><span>S5</span><span>S6</span></div>
+      </div>
+      <div class="tl-row">
+        <h4>Imersão e estratégia<small>Semana 1</small></h4>
+        <div class="tl-track"><div class="tl-bar" style="--s:1;--e:1">Brief</div></div>
+      </div>
+      <div class="tl-row">
+        <h4>Identidade Visual<small>Semanas 2 e 3</small></h4>
+        <div class="tl-track"><div class="tl-bar hot" style="--s:2;--e:3">Conceito e sistema</div></div>
+      </div>
+      <div class="tl-row">
+        <h4>Papelaria e Assets<small>Semana 4</small></h4>
+        <div class="tl-track"><div class="tl-bar" style="--s:4;--e:4">Aplicações</div></div>
+      </div>
+      <div class="tl-row">
+        <h4>Manual e Apresentação<small>Semanas 4 e 5</small></h4>
+        <div class="tl-track"><div class="tl-bar" style="--s:4;--e:5">Documentação</div></div>
+      </div>
+      <div class="tl-row">
+        <h4>Design System e Website<small>Semanas 4 a 6</small></h4>
+        <div class="tl-track"><div class="tl-bar hot" style="--s:4;--e:6">Design System, interface e protótipo</div></div>
+      </div>
+    </div>
+
+    <div class="marks rv">
+      <div class="mark"><b>Marco 1 · fim da S1</b><span>Validação do brief criativo.</span></div>
+      <div class="mark"><b>Marco 2 · fim da S3</b><span>Aprovação do conceito de marca.</span></div>
+      <div class="mark"><b>Marco 3 · fim da S6</b><span>Entrega final e repasse dos arquivos.</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 06 INVESTIMENTO -->
+<section class="slide" id="investimento">
+  <div class="col">
+    <p class="label rv"><i>06</i> Investimento</p>
+    <h2 class="rv">Projeto completo, em <em>condição de parceria.</em></h2>
+    <div class="inv">
+      <div class="price-box rv">
+        <p class="price-ref">Valor de referência do escopo: <s>R$ 8.640</s></p>
+        <p class="price"><sup>R$</sup>4.826</p>
+        <p class="price-note">Valor total para as seis frentes do escopo, com impostos inclusos. Condição especial para a Argos, válida para aceite até 23 de dezembro de 2026.</p>
+        <div class="pay">
+          <div><b>Parcela 1 · 50%</b><strong>R$ 2.413</strong><span>No aceite da proposta. Dá início ao projeto.</span></div>
+          <div><b>Parcela 2 · 50%</b><strong>R$ 2.413</strong><span>Na entrega final, antes do repasse dos arquivos.</span></div>
+        </div>
+      </div>
+      <div class="incl rv">
+        <h3>Incluído</h3>
+        <ul class="yes">
+          <li>Todas as entregas descritas na seção 03</li>
+          <li>Duas rodadas de ajustes por etapa de aprovação</li>
+          <li>Arquivos finais editáveis e fechados (AI, SVG, PDF, PNG e Figma)</li>
+          <li>Reuniões de imersão, apresentação do conceito e entrega</li>
+        </ul>
+        <h3>Não incluído</h3>
+        <ul class="no">
+          <li>Desenvolvimento e publicação do website e implementação do Design System em código</li>
+          <li>Telas internas dos sistemas e produtos Argos</li>
+          <li>Logotipos individuais para cada plataforma</li>
+          <li>Redação de novos conteúdos, fotografia e banco de imagens</li>
+          <li>Impressão gráfica e registro de marca no INPI</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 07 TERMOS -->
+<section class="slide light" id="termos">
+  <div class="col">
+    <p class="label rv"><i>07</i> Termos</p>
+    <h2 class="rv">Regras claras <em>para os dois lados.</em></h2>
+    <div class="terms">
+      <div class="term rv"><b>Ajustes</b><p>Duas rodadas de ajustes por etapa de aprovação. Mudanças de direção após uma etapa aprovada são orçadas à parte.</p></div>
+      <div class="term rv"><b>Prazos</b><p>O cronograma depende do retorno da Argos em até 3 dias úteis por rodada. Atrasos de retorno deslocam as datas na mesma proporção.</p></div>
+      <div class="term rv"><b>Propriedade intelectual</b><p>Os direitos de uso da marca e dos materiais são transferidos integralmente à Argos após a quitação. A Spoonful pode exibir o projeto em seu portfólio.</p></div>
+      <div class="term rv"><b>Conteúdo</b><p>Textos, dados e imagens são fornecidos pela Argos. O website parte do conteúdo do portal e do portfólio atuais, com ajustes de títulos e hierarquia.</p></div>
+      <div class="term rv"><b>Confidencialidade</b><p>Informações estratégicas e comerciais compartilhadas durante o projeto são tratadas como confidenciais pelas duas partes.</p></div>
+      <div class="term rv"><b>Cancelamento</b><p>Em caso de cancelamento após o início, as etapas concluídas ou em andamento são devidas na proporção do que foi executado.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 08 FECHAMENTO -->
+<section class="slide close" id="proximo">
+  <svg class="rings" viewBox="0 0 800 800" aria-hidden="true">
+    <circle cx="400" cy="400" r="398"/>
+    <circle class="hot" cx="400" cy="400" r="278"/>
+    <circle cx="400" cy="400" r="158"/>
+    <circle class="dot" cx="400" cy="400" r="7"/>
+  </svg>
+  <div class="col" style="position:relative;width:100%">
+    <p class="label"><i>08</i> Próximos passos</p>
+    <h2>Vamos dar forma <em>à Argos?</em></h2>
+    <p class="lead">Com o aceite, enviamos o contrato e o questionário de marca e já agendamos a reunião de imersão. A partir daí são seis semanas até a entrega.</p>
+    <div class="cta">
+      <a class="btn solid" href="https://wa.me/5521996145512?text=Ol%C3%A1%2C%20Fabricio.%20Vamos%20seguir%20com%20a%20proposta%20de%20Branding%20da%20Argos.">Aceitar pelo WhatsApp</a>
+      <a class="btn" href="mailto:fabricio@spoonful.com.br?subject=Proposta%20de%20Branding%20%E2%80%94%20Argos">fabricio@spoonful.com.br</a>
+    </div>
+    <div class="foot">
+      <span>Fabricio Sacramento · Spoonful Design</span>
+      <span>+55 21 99614-5512 · spoonful.com.br</span>
+      <span>Rio de Janeiro · 12.2026</span>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<script>
+(function(){
+  document.documentElement.classList.add('js');
+  var bar=document.getElementById('progress');
+  function onScroll(){
+    var h=document.documentElement;
+    var max=h.scrollHeight-h.clientHeight;
+    bar.style.width=(max>0?(h.scrollTop/max)*100:0)+'%';
+  }
+  window.addEventListener('scroll',onScroll,{passive:true});
+  onScroll();
+  var els=document.querySelectorAll('.rv');
+  if(!('IntersectionObserver' in window)){
+    for(var i=0;i<els.length;i++)els[i].classList.add('in');
+    return;
+  }
+  var io=new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}
+    });
+  },{threshold:.12,rootMargin:'0px 0px -6% 0px'});
+  els.forEach(function(el){io.observe(el);});
+})();
+</script>
+</body>
+</html>
